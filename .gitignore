@@ -1,0 +1,19 @@
+# Build outputs & temporary files
+native/build/
+*.exe
+*.o
+*.obj
+*.pdb
+*.tmp
+*.tmp.*
+scoped_dir*
+
+# Local runtime config, backups & test artifacts
+settings.json
+backup/
+fixtures/
+*.bmp
+*.png
+check.txt
+fixture.test
+times.txt
